@@ -1,0 +1,46 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:rgb(219, 212, 212);
+}
+.RegistrationFrom h3{
+    text-align: center;
+    font-size: 35px;
+}
+.RegistrationFrom{
+    border-radius: 10px;
+    width: 350px;
+    background-color: white;
+    box-shadow: 10px 10px 10px rgb(202, 197, 197);
+
+}
+.from-group{
+    font-size:22px;
+    margin-bottom: 20px;
+}
+.from-group label{
+    margin-left: 20px;
+    
+    
+}
+.from-group input {
+    width: 85%;
+    height: 35px;
+    margin-left: 20px;
+    border-radius: 5px;
+    font-size: 20px;
+    
+}
+button{
+    width: 85%;
+    height: 35px;
+    margin-left: 23px;
+    border-radius: 5px;
+    font-size: 25px;
+    background-color: blue;
+    color:white;
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
